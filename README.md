@@ -99,4 +99,4 @@ Every definition is listed in [docs/formulas.md](docs/formulas.md) and in the wo
 
 ---
 
-Built by **[Jahangir Alam](https://github.com/jahangirartist)**, Brand & Communications Lead (MBA, Finance), Dhaka. Part of **Golden Assets**, free systems for businesses without a data team. See also the [30-Day ICE Content Calendar](https://github.com/jahangirartist/golden-assets-ice-content-calendar).
+Built by **[Jahangir Alam](https://github.com/jahangirartist)**, Brand & Marketing Strategist (MBA, Finance), Dhaka. Part of **Golden Assets**, free systems for businesses without a data team. See also the [30-Day ICE Content Calendar](https://github.com/jahangirartist/golden-assets-ice-content-calendar).
